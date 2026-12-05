@@ -2,8 +2,8 @@ import com.vanniktech.maven.publish.AndroidSingleVariantLibrary
 import com.vanniktech.maven.publish.SonatypeHost
 
 plugins {
-    id("com.android.library")
-    id("com.vanniktech.maven.publish")
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.vanniktech.maven.publish)
 }
 
 group = findProperty("GROUP") as String
@@ -34,7 +34,7 @@ android {
 }
 
 dependencies {
-    api("androidx.appcompat:appcompat:1.7.1")
+    api(libs.appcompat)
 }
 
 mavenPublishing {
