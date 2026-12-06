@@ -1,9 +1,16 @@
 [versions]
-agp = "9.1.0"
-vanniktech = "0.30.0"
-appcompat = "1.7.1"
+agp = "9.5.3"
+kotlin = "2.5.0"
+dokka = "2.3.0"
+vanniktech = "0.37.0"
+compileSdk = "37"
+compileSdkMinor = "2"
+targetSdk = "37"
+appMinSdk = "23"
+libraryMinSdk = "23"
+appcompat = "1.8.0"
 recyclerview = "1.4.0"
-material = "1.13.0"
+material = "1.14.0"
 
 [libraries]
 appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
@@ -13,4 +20,6 @@ material = { module = "com.google.android.material:material", version.ref = "mat
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
 vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech" }
